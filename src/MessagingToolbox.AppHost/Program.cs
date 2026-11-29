@@ -42,7 +42,7 @@ IResourceBuilder<RabbitMQServerResource> rabbit = builder.AddRabbitMQ("rabbit")
 
 if (bool.TryParse(builder.Configuration["Toolbox:RunFromSource"], out bool runFromSource) && runFromSource)
 {
-    builder.AddProject<MessagingToolbox_Web>("toolbox")
+    builder.AddDotnetProject("toolbox","../MessagingToolbox.Web/MessagingToolbox.Web.csproj")
         .WithMessagingToolboxConnection(messaging)
         .WithMessagingToolboxConnection(audit)
         .WithMessagingToolboxConnection(rabbit);
