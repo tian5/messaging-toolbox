@@ -20,8 +20,8 @@
         <PackageReference Include="Aspire.Hosting.Azure.ServiceBus" />
         <!-- Recognizes RabbitMQ server resources and their management endpoint. -->
         <PackageReference Include="Aspire.Hosting.RabbitMQ" />
-        <!-- Lifts Aspire's vulnerable transitive MessagePack to a patched version, for consumers too. -->
-        <PackageReference Include="MessagePack" />
+        <!-- Lifts vulnerable transative dependency can be removed when patched in source packages -->
+        <PackageReference Include="Microsoft.Bcl.Cryptography" />
     </ItemGroup>
 
     <!-- Pins the container image to the package version for tag builds (v* tags push both the
