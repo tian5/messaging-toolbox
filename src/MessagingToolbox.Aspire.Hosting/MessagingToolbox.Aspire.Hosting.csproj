@@ -22,6 +22,10 @@
         <PackageReference Include="Aspire.Hosting.RabbitMQ" />
         <!-- Lifts vulnerable transative dependency can be removed when patched in source packages -->
         <PackageReference Include="Microsoft.Bcl.Cryptography" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" />
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+        <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
+        <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" />
     </ItemGroup>
 
     <!-- Pins the container image to the package version for tag builds (v* tags push both the
